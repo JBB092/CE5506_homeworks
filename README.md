@@ -1,2 +1,5 @@
-# CE5506_homeworks
-This repository was created to store assignments for the course Introduction to Pattern Recognition (CE5506), part of the Computer Engineering program at the Tecnológico de Costa Rica
+# Instituto Tecnológico de Costa Rica
+## Introducción al Reconocimiento de Patrones (CE5506) / Introduction to Pattern Recognition (CE5506)
+### Estudiante / Student:
+
+José Bernardo Barquero Bonilla (2023150476)
